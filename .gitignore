@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+.env*
+!.env.example
+*.log
+node_modules/
+.next/
+content/notes/
+data/
+*.tsbuildinfo
+next-env.d.ts
